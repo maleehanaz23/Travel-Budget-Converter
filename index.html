@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="F:\Travel budget converter\style.css">
+  </head>
+<body>
+  <div class="container">
+    <h1 id="app-title">Travel Budget Converter</h1>
+
+    Theme & Language
+    <div class="theme-toggle">
+      🌓 Theme:
+      <select id="themeSelect">
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+    </div>
+
+    <div class="language-toggle">
+      🌐 Language:
+      <select id="languageSelect">
+        <option value="en">🇺🇸 English</option>
+        <option value="ur">🇵🇰 اردو</option>
+        <option value="tr">🇹🇷 Türkçe</option>
+      </select>
+    </div>
+
+    <!-- Currency Grid -->
+    <div class="grid">
+      <div class="card"><label for="PKR"><img src="https://flagcdn.com/w40/pk.png" width="25"/>🇵🇰 Pakistani Rupee (PKR)</label><input type="number" id="PKR"/></div>
+      <div class="card"><label for="USD"><img src="https://flagcdn.com/w40/us.png" width="25"/>🇺🇸 US Dollar (USD)</label><input type="number" id="USD"/></div>
+      <div class="card"><label for="EUR"><img src="https://flagcdn.com/w40/eu.png" width="25"/>🇪🇺 Euro (EUR)</label><input type="number" id="EUR"/></div>
+      <div class="card"><label for="GBP"><img src="https://flagcdn.com/w40/gb.png" width="25"/>🇬🇧 Pound Sterling (GBP)</label><input type="number" id="GBP"/></div>
+      <div class="card"><label for="AED"><img src="https://flagcdn.com/w40/ae.png" width="25"/>🇦🇪 UAE Dirham (AED)</label><input type="number" id="AED"/></div>
+      <div class="card"><label for="TRY"><img src="https://flagcdn.com/w40/tr.png" width="25"/>🇹🇷 Turkish Lira (TRY)</label><input type="number" id="TRY"/></div>
+      <div class="card"><label for="SAR"><img src="https://flagcdn.com/w40/sa.png" width="25"/>🇸🇦 Saudi Riyal (SAR)</label><input type="number" id="SAR"/></div>
+      <div class="card"><label for="INR"><img src="https://flagcdn.com/w40/in.png" width="25"/> Indian Rupee (INR)</label><input type="number" id="INR"/></div>
+      <div class="card"><label for="CNY"><img src="https://flagcdn.com/w40/cn.png" width="25"/> Chinese Yuan (CNY)</label><input type="number" id="CNY"/></div>
+      <div class="card"><label for="AUD"><img src="https://flagcdn.com/w40/au.png" width="25"/> Australian Dollar (AUD)</label><input type="number" id="AUD"/></div>
+      <div class="card"><label for="CAD"><img src="https://flagcdn.com/w40/ca.png" width="25"/> Canadian Dollar (CAD)</label><input type="number" id="CAD"/></div>
+      <div class="card"><label for="JPY"><img src="https://flagcdn.com/w40/jp.png" width="25"> Japanese Yen (JPY)</label><input type="number" id="JPY"/></div>
+      <div class="card"><label for="RUB"><img src="https://flagcdn.com/w40/ru.png" width="25"> Russian Ruble (RUB)</label><input type="number" id="RUB"/></div>
+      <div class="card"><label for="ZAR"><img src="https://flagcdn.com/w40/za.png" width="25"> South African Rand (ZAR)</label><input type="number" id="ZAR"/></div>
+      <div class="card"><label for="MYR"><img src="https://flagcdn.com/w40/my.png" width="25"> Malaysian Ringgit (MYR)</label><input type="number" id="MYR"/></div>
+
+
+    </div>
+
+    <!-- Buttons -->
+    <div class="row">
+      <button onclick="clearEntries()">🧹 Clear Entries</button>
+      <button onclick="saveBudget()">💾 Save My Budget</button>
+      <button onclick="showHistory()">📜 Show History</button>
+    </div>
+
+    <!-- History -->
+    <div id="history" class="history" style="display:none">
+      <h3>📌 Budget History</h3>
+      <div id="historyList" class="history-box"></div>
+      <button onclick="clearHistory()">❌ Clear History</button>
+    </div>
+  </div>
+
+<!-- custom js -->
+    <script src="F:\Travel budget converter\script.js"></script>
+</body>
+</html >
